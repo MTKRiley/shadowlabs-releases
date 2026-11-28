@@ -1,0 +1,11 @@
+{
+  "version": "0.3.2",
+  "notes": "ShadowLabs 0.3.2: tickets from the Notion course, and auto-update.",
+  "pub_date": "2026-11-28T17:15:12Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEFGUkVNSkxoZ2dOZkJLOXMzM1VWTGhPdGpDdWNpQ2g1dENrSmFySm02ZmdnVXJNVmgrQ2g5TG95OVhDaGdibW9nRGJlV1pjeHBBeEc2UHRTUmZYcHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg0MjI1CWZpbGU6U2hhZG93TGFic18wLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIKT1lhTDU2QUhobXVCNWFtc1JORm9pZnhqNE5hMTNOWkV4TGFmbEhPbU5zNDJmMXB0VU9BUytUOEVWK0ZabSt1NlNzQ2lVUkdnampRWTJvRXJxUUdPQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.2/ShadowLabs_0.3.2_x64-setup.exe"
+    }
+  }
+}
