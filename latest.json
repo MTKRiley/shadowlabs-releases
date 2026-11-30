@@ -1,11 +1,11 @@
 {
-  "version": "0.3.3",
-  "notes": "ShadowLabs 0.3.3: first update through the feed (no other changes).",
-  "pub_date": "2026-11-28T17:15:12Z",
+  "version": "0.3.4",
+  "notes": "ShadowLabs 0.3.4: every lab guide and the new cut sheet tab now match the Notion course word for word, the labs follow the new course order, the pod pick is gone, and the pod files are v0.5.8. Lab 01 ships as saved from Notion at 23:34 UTC on 2026-11-29; its newer edits come in the next update.",
+  "pub_date": "2026-11-30T00:39:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbE9POWxVM2hXc3ZJNnI3d3VFcExiMjNHenFSaGttenBYM2U0Qlo5ejJSd1h5V1Bzak5nRzJ3aDA2dWF3eVhEb1BYdkdMY28rUWlKbVVkamJBdWdZcWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg0NzYxCWZpbGU6U2hhZG93TGFic18wLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMKaWdkcW9DZENFdFZpVVBvcExQV0REbE5XcW42eTlFY0lSYVgzc2hPelFZWmxNRlpzeGpBUDRLZUtZcWxYMEYzYUFRSXIyckpPV0RRTENEN29idS9KQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.3/ShadowLabs_0.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEFsRG1hWCsxOWpmTExVejM1aExsM2ZCMkF0VWhYTHNGZzhKNUdnUnJzNmVFN3J4K1BxVUJucTlOYVlOUktPdVJBbWRqanM2d0RPN2xVaWhwZWU2UFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5MTI4CWZpbGU6U2hhZG93TGFic18wLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQKb3JZYXB0clBTMlYwODBVUmI4U3Bwa1psMkdobHZ4WVFzU1ptWGNEUFVONktVZGFxaG9vYzhNVFJPYnh1b1lpSWNtekRzWVBzTDJlTGIvUmF6b3VTQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.4/ShadowLabs_0.3.4_x64-setup.exe"
     }
   }
 }
