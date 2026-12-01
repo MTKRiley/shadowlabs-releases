@@ -1,6 +1,6 @@
 {
   "version": "0.3.8",
-  "notes": "ShadowLabs 0.3.8. The app now finds your pod's lab in CML by the ShadowLabs pod marker in the lab's description, and finds each device by its ShadowLabs tag, so consoles open on the right lab even when lab names change. Lab 01 and Lab 02 text now matches the current Notion course pages (Lab 01 is titled Kit Onboarding). PCs on 0.3.7 update by themselves.",
+  "notes": "ShadowLabs 0.3.8. The app now finds your pod's lab in CML by the ShadowLabs pod marker in the lab's description, falling back to the exact \"Pod N - Base\" title, and says plainly when it can't find the lab or a device. Lab 01 and Lab 02 text now matches the current Notion course pages (Lab 01 is titled Kit Onboarding). PCs on 0.3.7 update by themselves.",
   "pub_date": "2026-12-01T14:26:21Z",
   "platforms": {
     "windows-x86_64": {
