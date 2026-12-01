@@ -1,11 +1,11 @@
 {
-  "version": "0.3.8",
-  "notes": "ShadowLabs 0.3.8. The app now finds your pod's lab in CML by the ShadowLabs pod marker in the lab's description, falling back to the exact \"Pod N - Base\" title, and says plainly when it can't find the lab or a device. Lab 01 and Lab 02 text now matches the current Notion course pages (Lab 01 is titled Kit Onboarding). PCs on 0.3.7 update by themselves.",
-  "pub_date": "2026-12-01T14:26:21Z",
+  "version": "0.3.9",
+  "notes": "ShadowLabs 0.3.9. The setup screen now has two logins: the CML login, used only for CML and its console server, and the device login, used for the lab devices and SD-WAN Manager. After this update, enter the device login once on the setup screen; until then, steps that need the devices say \"Device login not set\". PCs on 0.3.8 update by themselves.",
+  "pub_date": "2026-12-01T18:06:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEEvdUl3RWxhcXZldmMrNkROK1I4allNaDVLbExQYmdKYmJFYzVOUElYWldFbFJuc08rRS9NYjMzT2p3STVQSHBRRHVYNmZOd3JZSzRheHcyc3hTQUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0OTEyCWZpbGU6U2hhZG93TGFic18wLjMuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjgKdTVoMTZLTEMvK0VzYU1UcW1SUDBuTGozeFFXcmlleTJRMWplSWt0OWZYUU9HL3FKVnZlL1hGbUZDWHNTU3l1NHZNWmlmMlBkekRYcXprUGduTTlLQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.8/ShadowLabs_0.3.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEJsbEgvTXhFb1VoZk1MdElDMG1xSzlqVFVLNXNaamJLeStXVWcwa2Rwdmp4NFZPS2lBQ0JjWThLMERPN3R3eVh2MnkwQ0ZsN0VVTis3N29Dbkt0UlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4MTQ3CWZpbGU6U2hhZG93TGFic18wLjMuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjkKQnBYY1I3YjZVV3hESVNPNDU4V2NmUEY1SE5wY0VvOGRkbkFkWjhscVlhVDFkK2JNcjUyS0lscVZieldTTUNlLzlmUXVkMittY253dGNhV0tNQlVOQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.9/ShadowLabs_0.3.9_x64-setup.exe"
     }
   }
 }
