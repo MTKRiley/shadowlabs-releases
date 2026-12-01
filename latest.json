@@ -1,11 +1,11 @@
 {
-  "version": "0.3.9",
-  "notes": "ShadowLabs 0.3.9. The setup screen now has two logins: the CML login, used only for CML and its console server, and the device login, used for the lab devices and SD-WAN Manager. After this update, enter the device login once on the setup screen; until then, steps that need the devices say \"Device login not set\". PCs on 0.3.8 update by themselves.",
-  "pub_date": "2026-12-01T18:06:25Z",
+  "version": "0.3.10",
+  "notes": "ShadowLabs 0.3.10. The CML and device logins are now built into the app, so setup only asks for the CML address (IP or FQDN); Settings has its own button, and messages that need it name it. Lab 02 and Lab 05 follow the current Notion pages; Lab 05 is now \"BGP to the Core Switch\". Released before a Windows launch check on Travis's word: \"just post it I will test it myself\". PCs on 0.3.9 update by themselves.",
+  "pub_date": "2026-12-01T22:32:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEJsbEgvTXhFb1VoZk1MdElDMG1xSzlqVFVLNXNaamJLeStXVWcwa2Rwdmp4NFZPS2lBQ0JjWThLMERPN3R3eVh2MnkwQ0ZsN0VVTis3N29Dbkt0UlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4MTQ3CWZpbGU6U2hhZG93TGFic18wLjMuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjkKQnBYY1I3YjZVV3hESVNPNDU4V2NmUEY1SE5wY0VvOGRkbkFkWjhscVlhVDFkK2JNcjUyS0lscVZieldTTUNlLzlmUXVkMittY253dGNhV0tNQlVOQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.9/ShadowLabs_0.3.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbERUSTd3aWY2M1Qxb25lRVdWL0lvS2h3KzlGdWZqWDVHVjYvcWFLbWJhQWU0OVZFM3F0NGtaZngzT1NhUnNuTVQ2VndhMk9iWCtYNUZrQTcxeDdKTFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY0MjIyCWZpbGU6U2hhZG93TGFic18wLjMuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xMApSMmszaWlsK0NjUWYyZFZNSXZoaUZad3RrbiswTk5NYnVPWnBCVXIweDhETmRtczh0N2RXNTlxRTJmR2UvYzJnTlRqUlZObVFhZllvRUNiaHJuMXlBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.10/ShadowLabs_0.3.10_x64-setup.exe"
     }
   }
 }
