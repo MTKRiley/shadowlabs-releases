@@ -1,11 +1,11 @@
 {
-  "version": "0.3.7",
-  "notes": "ShadowLabs 0.3.7. Lab 01 now has the course's 20 steps and matches Notion, so the Lab 01 exception used for 0.3.4 and 0.3.5 is no longer needed. Labs 01 to 08 each have a multiple-choice knowledge check that shows pass or fail per question, with no score. Scoring is gone from the app; old points stay on disk but aren't shown. Lab diagrams open without being cut off or scrolling twice, and the lab carousel's dashes are fixed. Carries the 0.3.6 installer fix: old lab files are cleared on every kind of install. PCs on 0.3.5 update by themselves.",
-  "pub_date": "2026-11-30T04:53:59Z",
+  "version": "0.3.8",
+  "notes": "ShadowLabs 0.3.8. The app now finds your pod's lab in CML by the ShadowLabs pod marker in the lab's description, and finds each device by its ShadowLabs tag, so consoles open on the right lab even when lab names change. Lab 01 and Lab 02 text now matches the current Notion course pages (Lab 01 is titled Kit Onboarding). PCs on 0.3.7 update by themselves.",
+  "pub_date": "2026-12-01T14:26:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEN3a2ZGbWhPVUVuZ1JVbHFXQk5KVlVOOGhoMkNUa1J0dmp5OGs2dUVwV2QyOHJTb1pMeGhVU3FVaytuZk56MXJld0M0VmNJUGJuZ2hEbEJ6R1cyQ2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE0MTQ1CWZpbGU6U2hhZG93TGFic18wLjMuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjcKTUQvT1pvZHJKczZKSWFXK0VTejkvYVVvWjFPS21TRHJEdHZZdXhvek50WTN0TGp0S3RkdjBTTTFpMVFBWTdvY1h2OGs2bEpJOGxPTFNKRUF3MUJLQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.7/ShadowLabs_0.3.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEEvdUl3RWxhcXZldmMrNkROK1I4allNaDVLbExQYmdKYmJFYzVOUElYWldFbFJuc08rRS9NYjMzT2p3STVQSHBRRHVYNmZOd3JZSzRheHcyc3hTQUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0OTEyCWZpbGU6U2hhZG93TGFic18wLjMuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjgKdTVoMTZLTEMvK0VzYU1UcW1SUDBuTGozeFFXcmlleTJRMWplSWt0OWZYUU9HL3FKVnZlL1hGbUZDWHNTU3l1NHZNWmlmMlBkekRYcXprUGduTTlLQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.8/ShadowLabs_0.3.8_x64-setup.exe"
     }
   }
 }
