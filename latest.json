@@ -1,11 +1,11 @@
 {
-  "version": "0.3.11",
-  "notes": "ShadowLabs 0.3.11. Lab 04 and Lab 05 follow the Notion pages as edited on 2026-12-02: Lab 05 is \"BGP to the Core Switch\" throughout, and Lab 05 Ticket 02 hint 3 now says to save the fix on Spoke4-SW (Lab 03, Reference 02). PCs on 0.3.10 update by themselves.",
-  "pub_date": "2026-12-02T14:58:20Z",
+  "version": "0.3.12",
+  "notes": "ShadowLabs 0.3.12: the blue notes are gone everywhere; the module list on the left is gone, and the lab and ticket bar now sits over the ticket and stays at the top; a new Course tab and a Slides button show the course slide deck (with Full screen and Open in your PDF viewer) once a deck is added to the app; a lab can carry Helpful commands beside the ticket, each with Copy and Send to console. Updates itself from 0.3.11.",
+  "pub_date": "2026-12-02T18:19:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbERIbFcyUENWV1hKWERUOWNuUDZtTUl6emtSYnBUdUFKa0J2T3hTajUwNFh1VW5FdU9mbTZNRVFUakJIb0dWOU8vNm9CYk5JeUJrNi90UlJPcHlEbndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIzMTk0CWZpbGU6U2hhZG93TGFic18wLjMuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xMQpqaG5WVlAwdjV3MS9pYW5mSkduWU9ML0NNNnFwVFJZdUE1MW1FUUhCWGRNeE1EN04vNGl1RWlkbVE4RnV3aS9JT1lNRElrdWNGem11Y0RHdFZ0dGZDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.11/ShadowLabs_0.3.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbmZjdVZmMmFzbEs2MDhUQzdVa3dkN21GZGpQNGs4RDRGNFY4VEltWkltZlB2dmRZVjY0eUFwODQ3NzNIYWg3N3NoY1RvVi9QdUZ1UnFuWlEyeHJDWUF5THErMlJNSXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM1NDIwCWZpbGU6U2hhZG93TGFic18wLjMuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xMgpTdUtFS3Q5MlZKa203U0hDbS9oTW9haWp2SUczNUw2aDZtaEZJdDJkbmpVeFdrZnFTMGV4akQ4TmJEdU5iYUhqcnFQekpYQU94VGtOdzdPdXlaUUZBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/MTKRiley/shadowlabs-releases/main/app/0.3.12/ShadowLabs_0.3.12_x64-setup.exe"
     }
   }
 }
